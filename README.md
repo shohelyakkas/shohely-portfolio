@@ -3,7 +3,7 @@
 A modern, responsive portfolio website built with React and Vite.
 
 ## 🚀 Live Demo
-[View Live Site](YOUR_DEPLOYMENT_URL_HERE)
+[View Live Site](https://shohely-portfolio.vercel.app)
 
 ## 👨‍💻 Student Information
 - **Name**: Shohely Akkas
